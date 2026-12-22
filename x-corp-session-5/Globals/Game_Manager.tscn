@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://4vsklweg4ka"]
+
+[ext_resource type="Script" uid="uid://dn83xja425s6c" path="res://Globals/game_manager.gd" id="1_otso5"]
+
+[node name="Node" type="Node" unique_id=785459236]
+script = ExtResource("1_otso5")
